@@ -1,27 +1,58 @@
-# Practice-Beijing-Air-Quality-analytics
-Interactive Power BI dashboard for Beijing air quality analysis. Includes advanced DAX measures and ETL processes for environmental data insights.
-----------------------------------------------------------------------------------------------------------------------------------------------------------
+# Beijing Air Quality Analytics
 
-Overview
+![Power BI](https://img.shields.io/badge/Power_BI-Desktop-F2C811)
+![DAX](https://img.shields.io/badge/DAX-measures-blue)
+![Power Query](https://img.shields.io/badge/ETL-Power_Query-green)
+![License](https://img.shields.io/badge/license-MIT-lightgrey)
 
-This project presents an interactive analysis of air quality in Beijing, utilizing a dataset from a specialized Udemy course. The dashboard explores the relationship between climate variables (temperature, humidity) and chemical pollutants (NO2, CO, Sulphur), providing a clear view of environmental trends over a year-long period.
+**Interactive Power BI dashboard of Beijing air quality over one year** — how temperature and humidity relate
+to NO2, CO and sulphur levels, built on a dataset from a Udemy course.
 
-----------------------------------------------------------------------------------------------------------------------------------------------------------
+---
 
-Key Questions Answered
+## Questions it answers
 
-  Pollution Trends: How do NO2 and CO levels fluctuate on an hourly basis?
-  Extreme Conditions: What were the exact dates and times for the highest temperature and humidity levels?
-  Air Composition: What is the average distribution of rare compounds and hourly air contents?
+| # | Question |
+|---|----------|
+| 1 | How do NO2 and CO levels change hour by hour? |
+| 2 | On which exact dates and times were temperature and humidity highest? |
+| 3 | What is the average composition of the air, including rare compounds, by hour? |
 
-Data Engineering (ETL Process)
+---
 
-A rigorous data cleaning process was performed using PowerQuery to ensure the integrity of the analysis:
+## Data preparation (Power Query)
 
-  Data Cleaning: Removed null values and handled empty records to prevent skewing averages.
-  Data Typing: Validated and corrected data types for dates, times, and numerical pollutants.
-  Feature Selection: Conducted a utility audit of columns, removing irrelevant data to optimize model performance.
+1. **Cleaning** — null values and empty records removed so they do not skew the averages.
+2. **Data types** — dates, times and pollutant values validated and corrected.
+3. **Column selection** — columns with no use for the analysis removed to keep the model light.
 
-Advanced DAX Measures
+---
 
-To identify specific environmental milestones, I developed custom DAX measures that filter the dataset based on maximum values.
+## DAX measures
+
+Custom measures filter the dataset to its maximum values to find the date and time of each extreme
+(highest temperature, highest humidity).
+
+---
+
+## Files
+
+```
+Beijin Air Quality.pbix   # Power BI Desktop report: model, measures and dashboard
+```
+
+Open it with Power BI Desktop (free, Windows).
+
+---
+
+## License
+
+The dashboard and its measures are under the [MIT License](LICENSE). The dataset comes from a Udemy course
+and is not covered by that license.
+
+---
+
+## 👤 Author
+
+**Manuel Humberto Gutierrez Moreno** — Industrial Engineer · Business Control & Data Analytics
+[LinkedIn](https://linkedin.com/in/gutierrezmh/) · [GitHub](https://github.com/mhgm1141)
